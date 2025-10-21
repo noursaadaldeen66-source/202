@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>موقع Brain Technology - التطبيقات</title>
+    <link rel="stylesheet" href="css/Style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="home.html">الرئيسية</a></li>
+          <li><a href="AboutUs.html">من نحن</a></li>
+          <li><a href="apps.html">التطبيقات</a></li>
+          <li><a href="app_add.html">إضافة تطبيق</a></li>
+        </ul>
+        <div class="Logo"><img src="/images/1.png" alt="" /></div>
+      </nav>
+    </header>
+
+    <div class="container">
+      <main>
+        <h1>تطبيقات الذكاء الاصطناعي</h1>
+        <table id="apps-table">
+          <thead>
+            <tr>
+              <th>اسم التطبيق</th>
+              <th>اسم الشركة المطورة</th>
+              <th>مجال الاستخدام</th>
+              <th>مجاني</th>
+              <th>إظهار التفاصيل</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ChatGPT</td>
+              <td>OpenAI</td>
+              <td>Education</td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox free"
+                    data-app-id="1"
+                    checked
+                    disabled
+                  />
+                  <div
+                    class="custom-checkbox free-checkbox checked"
+                    data-app-id="1"
+                    data-type="free"
+                  ></div>
+                </div>
+              </td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox details"
+                    data-app-id="1"
+                  />
+                  <div
+                    class="custom-checkbox details-checkbox"
+                    data-app-id="1"
+                    data-type="details"
+                  ></div>
+                </div>
+              </td>
+            </tr>
+            <tr id="app-details-1" class="app-details">
+              <td colspan="5">
+                <p>
+                  <strong>عنوان الموقع الإلكتروني:</strong>
+                  <a href="https://chat.openai.com" target="_blank"
+                    >https://chat.openai.com</a
+                  >
+                </p>
+                <p>
+                  <strong>شرح مختصر:</strong> ChatGPT هو روبوت محادثة يعمل
+                  بالذكاء الاصطناعي يمكنه الإجابة على الأسئلة والمساعدة في
+                  المهام المختلفة مثل الكتابة والبرمجة وحل المشكلات.
+                </p>
+                <div class="media-container">
+                  <img
+                    src="images/OIP.jpeg"
+                    alt="ChatGPT Logo"
+                    class="app-logo"
+                  />
+                  <iframe
+                    width="314"
+                    height="214"
+                    src="https://www.youtube.com/embed/44eFf-tRiSg"
+                    title="Intro to Agent Builder"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                  <p>شعار تطبيق ChatGPT</p>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Midjourney</td>
+              <td>Midjourney Inc</td>
+              <td>Design</td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox free"
+                    data-app-id="2"
+                    disabled
+                  />
+                  <div
+                    class="custom-checkbox free-checkbox"
+                    data-app-id="2"
+                    data-type="free"
+                  ></div>
+                </div>
+              </td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox details"
+                    data-app-id="2"
+                  />
+                  <div
+                    class="custom-checkbox details-checkbox"
+                    data-app-id="2"
+                    data-type="details"
+                  ></div>
+                </div>
+              </td>
+            </tr>
+            <tr id="app-details-2" class="app-details">
+              <td colspan="5">
+                <p>
+                  <strong>عنوان الموقع الإلكتروني:</strong>
+                  <a href="https://www.midjourney.com" target="_blank"
+                    >https://www.midjourney.com</a
+                  >
+                </p>
+                <p>
+                  <strong>شرح مختصر:</strong> Midjourney هو تطبيق ذكاء اصطناعي
+                  يقوم بإنشاء صور فنية بناءً على أوصاف نصية. يمكن للمستخدمين
+                  إدخال أي وصف وسيقوم التطبيق بإنشاء صورة فريدة تعبر عن هذا
+                  الوصف.
+                </p>
+                <div class="media-container">
+                  <img
+                    src="images/midjou.png"
+                    alt="Midjourney Logo"
+                    class="app-logo"
+                  />
+                  <iframe
+                    width="314"
+                    height="214"
+                    src="https://www.youtube.com/embed/BuJwmTCfLUY"
+                    title="Midjourney V7 Just Changed Everything – It&#39;s Coming for Photoshop!"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                  <p>شعار تطبيق Midjourney</p>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>Grammarly</td>
+              <td>Grammarly Inc</td>
+              <td>Writing</td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox free"
+                    data-app-id="3"
+                    checked
+                    disabled
+                  />
+                  <div
+                    class="custom-checkbox free-checkbox checked"
+                    data-app-id="3"
+                    data-type="free"
+                  ></div>
+                </div>
+              </td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox details"
+                    data-app-id="3"
+                  />
+                  <div
+                    class="custom-checkbox details-checkbox"
+                    data-app-id="3"
+                    data-type="details"
+                  ></div>
+                </div>
+              </td>
+            </tr>
+            <tr id="app-details-3" class="app-details">
+              <td colspan="5">
+                <p>
+                  <strong>عنوان الموقع الإلكتروني:</strong>
+                  <a href="https://www.grammarly.com" target="_blank"
+                    >https://www.grammarly.com</a
+                  >
+                </p>
+                <p>
+                  <strong>شرح مختصر:</strong> Grammarly هو مساعد كتابة يعمل
+                  بالذكاء الاصطناعي يساعد المستخدمين في تحسين جودة كتابتهم من
+                  خلال تصحيح الأخطاء النحوية والإملائية وتحسين الأسلوب.
+                </p>
+                <div class="media-container">
+                  <img
+                    src="images/grammarly.png"
+                    alt="Grammarly Logo"
+                    class="app-logo"
+                  />
+                  <iframe
+                    width="314"
+                    height="214"
+                    src="https://www.youtube.com/embed/BuJwmTCfLUY"
+                    title="Midjourney V7 Just Changed Everything – It&#39;s Coming for Photoshop!"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                  <p>شعار تطبيق Grammarly</p>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>TensorFlow</td>
+              <td>Google</td>
+              <td>Development</td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox free"
+                    data-app-id="4"
+                    checked
+                    disabled
+                  />
+                  <div
+                    class="custom-checkbox free-checkbox checked"
+                    data-app-id="4"
+                    data-type="free"
+                  ></div>
+                </div>
+              </td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox details"
+                    data-app-id="4"
+                  />
+                  <div
+                    class="custom-checkbox details-checkbox"
+                    data-app-id="4"
+                    data-type="details"
+                  ></div>
+                </div>
+              </td>
+            </tr>
+            <tr id="app-details-4" class="app-details">
+              <td colspan="5">
+                <p>
+                  <strong>عنوان الموقع الإلكتروني:</strong>
+                  <a href="https://www.tensorflow.org" target="_blank"
+                    >https://www.tensorflow.org</a
+                  >
+                </p>
+                <p>
+                  <strong>شرح مختصر:</strong> TensorFlow هو إطار عمل مفتوح
+                  المصدر للتعلم الآلي تم تطويره من قبل Google. يساعد المطورين في
+                  بناء وتدريب نماذج الذكاء الاصطناعي بسهولة.
+                </p>
+                <div class="media-container">
+                  <img
+                    src="images/tensorflow.jpeg"
+                    alt="TensorFlow Logo"
+                    class="app-logo"
+                  />
+                  <iframe
+                    width="314"
+                    height="214"
+                    src="https://www.youtube.com/embed/BuJwmTCfLUY"
+                    title="Midjourney V7 Just Changed Everything – It&#39;s Coming for Photoshop!"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                  <p>شعار تطبيق TensorFlow</p>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td>IBM Watson</td>
+              <td>IBM</td>
+              <td>Business</td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox free"
+                    data-app-id="5"
+                    disabled
+                  />
+                  <div
+                    class="custom-checkbox free-checkbox"
+                    data-app-id="5"
+                    data-type="free"
+                  ></div>
+                </div>
+              </td>
+              <td>
+                <div class="checkbox-container">
+                  <input
+                    type="checkbox"
+                    class="toggle-checkbox details"
+                    data-app-id="5"
+                  />
+                  <div
+                    class="custom-checkbox details-checkbox"
+                    data-app-id="5"
+                    data-type="details"
+                  ></div>
+                </div>
+              </td>
+            </tr>
+            <tr id="app-details-5" class="app-details">
+              <td colspan="5">
+                <p>
+                  <strong>عنوان الموقع الإلكتروني:</strong>
+                  <a href="https://www.ibm.com/watson" target="_blank"
+                    >https://www.ibm.com/watson</a
+                  >
+                </p>
+                <p>
+                  <strong>شرح مختصر:</strong> IBM Watson هو منصة ذكاء اصطناعي
+                  للشركات تقدم مجموعة من الخدمات مثل تحليل البيانات واللغة
+                  الطبيعية والرؤية الحاسوبية لمساعدة الشركات في اتخاذ قرارات
+                  أفضل.
+                </p>
+                <div class="media-container">
+                  <img
+                    src="images/ibm.png"
+                    alt="IBM Watson Logo"
+                    class="app-logo"
+                  />
+                  <iframe
+                    width="314"
+                    height="214"
+                    src="https://www.youtube.com/embed/BuJwmTCfLUY"
+                    title="Midjourney V7 Just Changed Everything – It&#39;s Coming for Photoshop!"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                  <p>شعار تطبيق IBM Watson</p>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p><a href="app_add.html" class="button">إضافة تطبيق جديد</a></p>
+      </main>
+    </div>
+
+    <footer>
+      <p>© 2025 موقع Brain Technology جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/myFunctions.js"></script>
+  </body>
+</html>
